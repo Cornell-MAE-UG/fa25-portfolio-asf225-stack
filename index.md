@@ -6,7 +6,7 @@ title: Ayanna Fulga
 ## About Me
 
 
-![Profile Picture]({{ "/assets/images/Rocketry Headshot.JPG" | relative_url }}){: class="profile-image"}
+![Profile Picture]({{ "assets/images/27CORN-5486777_Fulga_00004.jpg" | relative_url }}){: class="profile-image"}
 
  
 My name is {{ site.name }}, and I am Propulsion Subteam Co-Lead at Cornell Rocketry Team, focusing on the end-to-end design of fluid systems for flight vehicles, including mechanically actuated valves and quick disconnects. I am proficient in SolidWorks for CAD modeling and ANSYS Static Structural for performance verification. I am also responsible for enhancing integration reliability for hybrid and liquid motor R&D campaigns.
