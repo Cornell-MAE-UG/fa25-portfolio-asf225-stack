@@ -5,80 +5,123 @@ permalink: /cv/
 ---
 ## Curriculum Vitae
 
-[Download my CV]({{ "/assets/Ayanna Fulga GitHub Resume .pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/Ayanna Fulga - CV (Grad School).pdf" | relative_url }}) in PDF format.
 
-
-**Email:** [asf225@cornell.edu](mailto:netID@cornell.edu) | | | **Phone:** +1 (857) 654-7251
+**Email:** [asf225@cornell.edu](mailto:asf225@cornell.edu)<br>
+**Phone:** +1 (857) 654-7251
 
 ---
 
-#### Objective
-Mechanical engineering junior at Cornell University with hands-on experience in propulsion systems, UAV prototyping, and high-pressure fluid system design. Seeking a role where I can apply my CAD, FEA, and CFD skills to develop reliable, high-performance hardware. Motivated by complex engineering challenges, rapid iteration, and contributing to teams building aerospace and robotics systems that operate in demanding environments.
+#### Professional Summary
+
+Senior Mechanical Engineering student at Cornell University with research interests in spacecraft propulsion, experimental fluid mechanics, and aerospace systems. Experienced in electric propulsion diagnostics, experimental system development, high-pressure fluid systems, mechanical design, and manufacturing. I intend to pursue a Ph.D. in Mechanical or Aerospace Engineering, with a focus on experimental research and a long-term career in aerospace research and development.
 
 ---
 
 #### Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical Engineering*  
-  GPA: 3.28/4.0 | Graduation: May, 2027
+
+**Cornell University, College of Engineering**<br>
+*Bachelor of Science in Mechanical Engineering*<br>
+Ithaca, NY<br>
+Expected May 2027
 
 ---
 
-#### Skills
-- **Software:** SolidWorks, ANSYS, LaTex, CFD
-- **Programming:** MATLAB  
-- **Tools:** CNC Lathe Machining, Mill Machining, 3D Printing  
+#### Research Experience
+
+**Lab Member — Advanced Space Technology Research and Architectures Lab (ASTRALab)**<br>
+*Cornell University, Fall 2026 – Present*
+
+- Assist in setting up experimental systems for electrospray thruster characterization, including time-of-flight (TOF) diagnostics and single-emitter testing.
+- Conduct plume measurements and current scans to characterize single emitters and emitter arrays.
+- Support the preparation of two-dimensional TOF experiments to investigate angular variations in plume characteristics.
+
+**Assistant in Research — Plasmadynamics and Electric Propulsion Laboratory (PEPL)**<br>
+*University of Michigan, Summer 2026*
+
+- Redesigned and rewired three heaterless cathode ignition boxes to enable remote operation.
+- Developed a custom LabVIEW interface for relay-based switching, improving accessibility of equipment within laboratory server racks.
+- Wired and commissioned a two-axis gantry system with a rotary stage using a Galil motion controller, integrating motors, encoders, home sensors, and limit switches.
+- Created electrical wiring diagrams, selected connectors and cable components, and fabricated custom wiring harnesses through soldering, crimping, and cable assembly.
+
+**Lab Member — Blade Leading Edge Erosion (BLEE) Lab**<br>
+*Cornell University, Fall 2025 – Spring 2026*
+
+- Developed three-dimensional erosion maps of wind turbine blades to characterize leading-edge damage for ANSYS analysis.
+- Evaluated aerodynamic, manufacturing, and economic tradeoffs associated with leading-edge erosion mitigation techniques.
+- Developed an air-density-dependent terminal velocity model for raindrops to improve blade erosion predictions.
 
 ---
 
 #### Engineering Experience
-- **Mechanical Reliability and Prototyping Intern at MITRE**  
-  May, 2025 - July, 2025
-  - Owned design and analysis tasks for drone capability development, contributing to their unmanned aerial systemsprogram
-  - Redesigned and optimized legacy drone CAD models in SolidWorks to improve ease of assembly and disassembly, reducing turnaround time for prototyping and field testing
-  - Performed CFD drag analysis to assess aerodynamic performance, then parameterized the CAD to enable streamlined future optimization and iteration
-  - Developed an in-air drone deployment mechanism, applying CAD and prototyping tools to improve mission flexibility; the system conserved battery life and expanded potential launch environments.  
-- **Propulsion Co-Lead at Cornell Rocketry Team**  
-  May, 2025 - Current
-  - Owning the end-to-end design of the flight vehicle fluid system, including a mechanically actuated valve (MAV) and quick disconnect (QD) for nitrous oxide fill and release
-  - Applying SolidWorks for CAD modeling of components, used ANSYS Static Structural to verify MAV performance under high-pressure flow, and ran trade studies to optimize system layout
-  - Improving flow efficiency and integration reliability across the full system—from fill station to rocket—while managing project logistics, timelines, and subsystem coordination for the 2026 hybrid and liquid motor R&D campaigns 
-- **Propulsion Sub-team Member at Cornell Rocketry Team**  
-  Oct, 2023 - May, 2025
-  - Solely owned the mechanically actuated valve (MAV) design, from ideation and product selection through iterative CAD modeling, static structural analysis, hardware fabrication, and full integration into the flight vehicle
-  - Used SolidWorks for iterative CAD design of MAV components, balancing strict mass and spatial constraints with manufacturability; accounted for CNC machining limitations and produced custom mounts for gear, ball valve, and servo
-  - Created and 3D-printed battery and pull-pin mounts tailored to the MAV geometry, ensuring robust and lightweight integration
-  - Applied static structural analysis in ANSYS to confirm MAV stability under high-pressure nitrous oxide flow, then coordinated with electrical and structures sub-teams to achieve seamless system compatibility
-  - Supported assembly and pressure testing of the full fluid system, culminating in a successful hybrid rocket launch to 12,100 ft with a motor burn thrust of 1,385 lbf, validating the MAV’s performance at flight scale
 
+**Propulsion Co-Lead — Cornell Rocketry Team**<br>
+*Cornell University, Summer 2025 – Summer 2026*
 
----
+- Led development of the flight vehicle fluid system, overseeing subsystem architecture, technical direction, and integration for hybrid and liquid engine projects.
+- Machined the motor casing and nitrous oxide tank using a CNC lathe for hydrostatic pressure testing.
+- Optimized fluid routing and subsystem integration while coordinating project timelines across propulsion, electrical, and structures teams.
+- Assembled, integrated, and verified the booster section through final vehicle assembly and pre-flight checks, contributing to a successful launch at the International Rocket Engineering Competition (IREC).
 
-#### Projects
-- **Blade Leading Edge Erosion (BLEE) Lab Member**    
-  - 3D mapping the severity of erosion on a wind turbine blade to analyze the damage in ANSYS
-  - Determining cost effective, aerodynamic, and easily applicable methods to reduce BLEE  
+**Mechanical Reliability and Prototyping Intern — MITRE**<br>
+*Bedford, MA, Summer 2025*
 
-- **Tripoli High-Power Rocketry Certifications (Level 1, 2, and 3)**    
-  - Successfully earned Tripoli Level 1 Certification by constructing and launching a high-power rocket with an H motor, achieving ~2000 ft altitude while meeting all stability, recovery, and safety requirements
-  - Progressed to Level 2 and 3 certifications, designing and building increasingly complex high-powered rockets capable of housing motors with impulses ranging from 640 Ns to over 5000 Ns
-  - Designed and integrated an avionics bay with altimeter and dual-deployment recovery system, enabling precise sequencing of drogue and main parachutes
-  - Selected a fiberglass airframe for the Level 3 rocket to provide both structural resilience and uninterrupted GPS signal transmission through the rocket body, critical for real-time flight tracking
-  - Used OpenRocket simulations to model flight dynamics, optimize stability margins, and verify deployment altitude parameters prior to launch  
+- Contributed to unmanned aerial systems development through mechanical design, aerodynamic analysis, and rapid prototyping.
+- Redesigned and optimized legacy drone CAD models in SolidWorks to improve assembly and disassembly, reducing turnaround time for prototyping and field testing.
+- Performed CFD drag analysis to evaluate aerodynamic performance and parameterized CAD models to facilitate future optimization.
+- Developed an in-air drone deployment mechanism to improve mission flexibility and conserve battery life.
+- Contributed to a final drone design utilized in the AFCENT "Drone Smoke" training exercise.
+
+**Propulsion Subteam Member — Cornell Rocketry Team**<br>
+*Cornell University, Fall 2023 – Summer 2025*
+
+- Owned the complete development of a mechanically actuated valve (MAV), from initial concept and component selection through CAD modeling, structural analysis, fabrication, and flight integration.
+- Designed custom components in SolidWorks, balancing mass and spatial constraints with CNC machining and manufacturing limitations.
+- Applied ANSYS Static Structural analysis to verify MAV integrity under high-pressure nitrous oxide operating conditions.
+- Supported final assembly and pressure testing of the flight vehicle fluid system.
+- Validated the MAV's performance at flight scale through a successful hybrid rocket launch to approximately 12,100 ft with a motor thrust of 1,385 lbf.
 
 ---
 
-#### Achievements & Certifications
-- Level 1, Tripoli, 2024  
+#### Selected Projects
+
+**High-Power Rocketry**
+
+- Earned Tripoli Level 1 and Level 2 certifications through the design, construction, and successful launch of rockets utilizing H and J motors, respectively.
+- Designed and integrated an avionics bay equipped with an altimeter and dual-deployment recovery system.
+- Utilized OpenRocket simulations to evaluate flight dynamics, optimize stability margins, and verify recovery deployment parameters.
 
 ---
 
-#### Extracurricular Activities
-- Member of Society of Women Engineers  
+#### Honors & Awards
+
+**Bart Conta Prize in Energy and Environment**<br>
+*Cornell University, Mechanical and Aerospace Engineering, May 2026*
+
+Awarded for outstanding work on a research or design project dealing with energy and the environment, specifically recognizing research in wind energy and blade leading-edge erosion mitigation techniques.
 
 ---
 
-#### References
-Available upon request.
+#### Certifications
+
+- Tripoli High-Power Rocketry Level 1 Certification
+- Tripoli High-Power Rocketry Level 2 Certification
+
+---
+
+#### Technical Skills
+
+- **CAD:** SolidWorks, Fusion 360, Creo
+- **Simulation and Analysis:** ANSYS Mechanical, Finite Element Analysis (FEA), Computational Fluid Dynamics (CFD)
+- **Programming and Instrumentation:** MATLAB, LabVIEW
+- **Experimental Techniques:** Time-of-flight diagnostics, plume characterization, current measurements, hydrostatic pressure testing
+- **Manufacturing:** CNC mill, CNC lathe, manual machining, 3D printing, soldering, wire harness fabrication
+- **Languages:** English (fluent), Romanian (fluent), Spanish (basic), German (basic), American Sign Language (basic)
+
+---
+
+#### Personal Interests
+
+Indoor rock climbing, via ferrata climbing, swimming, backcountry skiing, downhill mountain biking, puzzles, and crosswords.
 
 ---
